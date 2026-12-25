@@ -1,0 +1,9 @@
+A exact identities OK, branches: {'main': 5868, 'row': 117, 'trivial': 9}
+B d=3 N=8 D=(0, 1, 3) mu=0.222222222222 = (d-1)/d^2; ETF bound 0.238095
+B d=4 N=14 D=(0, 1, 4, 6) mu=0.187500000000 = (d-1)/d^2; ETF bound 0.192308
+B d=4 N=15 D=(0, 1, 3, 7) mu=0.187500000000 = (d-1)/d^2; ETF bound 0.196429
+B d=5 N=23 D=(0, 1, 3, 8, 14) mu=0.160000000000 = (d-1)/d^2; ETF bound 0.163636
+B d=5 N=24 D=(0, 1, 3, 9, 20) mu=0.160000000000 = (d-1)/d^2; ETF bound 0.165217
+B d=6 N=35 D=(0, 1, 3, 7, 12, 20) mu=0.138888888889 = (d-1)/d^2; ETF bound 0.142157
+C random ensembles OK, branches: {'main': 2498, 'row': 2} largest mu/bound 0.5402
+ALL CHECKS PASSED
